@@ -30,7 +30,7 @@ jobs:
             exit 1
           fi
           cd tmp_sb/avengers-doomsday-hub
-          supabase functions deploy ai-orchestrator --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
-          supabase functions deploy sync-external-apis --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
-          supabase functions deploy cron-dispatcher --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
-          supabase functions deploy admin-actions --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
+         supabase functions deploy ai-orchestrator --remote="$PROJECT_REF" --no-verify-jwt --use-api --yes
+          supabase functions deploy sync-external-apis --remote="$PROJECT_REF" --no-verify-jwt --use-api --yes
+          supabase functions deploy cron-dispatcher --remote="$PROJECT_REF" --no-verify-jwt --use-api --yes
+          supabase functions deploy admin-actions --remote="$PROJECT_REF" --no-verify-jwt --use-api --yes
