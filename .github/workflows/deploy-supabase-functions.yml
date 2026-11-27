@@ -26,7 +26,7 @@ jobs:
           PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
         run: |
           cd tmp_sb/avengers-doomsday-hub
-          supabase functions deploy ai-orchestrator --project-ref "$PROJECT_REF"
-          supabase functions deploy sync-external-apis --project-ref "$PROJECT_REF" --no-verify-jwt
-          supabase functions deploy cron-dispatcher --project-ref "$PROJECT_REF" --no-verify-jwt
-          supabase functions deploy admin-actions --project-ref "$PROJECT_REF"
+        supabase functions deploy ai-orchestrator --project-ref "$PROJECT_REF" --no-verify-jwt
+       supabase functions deploy sync-external-apis --project-ref "$PROJECT_REF" --no-verify-jwt
+       supabase functions deploy cron-dispatcher --project-ref "$PROJECT_REF" --no-verify-jwt
+       supabase functions deploy admin-actions --project-ref "$PROJECT_REF" --no-verify-jwt
