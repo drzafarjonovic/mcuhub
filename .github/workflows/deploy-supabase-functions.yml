@@ -19,7 +19,6 @@ jobs:
         run: |
           mkdir -p tmp_sb
           unzip -q avengers-doomsday-hub.zip -d tmp_sb
-
       - name: Deploy all 4 Edge Functions
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
